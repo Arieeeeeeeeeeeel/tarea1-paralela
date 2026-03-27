@@ -22,6 +22,7 @@ public class Ejercicio7_ServidorEco {
         }
     }
 
+    
     static void atenderCliente(Socket socket) {
         try {
             BufferedReader entrada = new BufferedReader(new InputStreamReader(socket.getInputStream()));
